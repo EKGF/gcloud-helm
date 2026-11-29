@@ -1,0 +1,8 @@
+version: 2
+updates:
+- package-ecosystem: docker
+  directory: /
+  schedule:
+    interval: cron
+    cronjob: 40 16 * * *
+    timezone: Etc/UTC
